@@ -1,0 +1,1689 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Feliz Cumpleaños Cristel ❤️</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+
+    font-family: Arial, sans-serif;
+
+    background:
+        radial-gradient(circle at center, #ffb6d9 0%, transparent 35%),
+        linear-gradient(135deg, #ff6f91, #c471ed, #6a82fb);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================
+   BOTÓN INICIAL
+========================= */
+
+#boton {
+    padding: 18px 38px;
+
+    border: none;
+    border-radius: 50px;
+
+    background: white;
+    color: #e94f86;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,.25);
+
+    transition: .3s;
+}
+
+#boton:hover {
+    transform: scale(1.08);
+}
+
+
+/* =========================
+   PANTALLA
+========================= */
+
+.cumple {
+    display: none;
+
+    position: relative;
+
+    width: 100%;
+    height: 100vh;
+}
+
+
+/* =========================
+   CENTRO
+========================= */
+
+.centro {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 500px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    z-index: 10;
+}
+
+
+/* =========================
+   CORAZÓN
+========================= */
+
+.corazon {
+    position: relative;
+
+    width: 110px;
+    height: 110px;
+
+    background: #ff1744;
+
+    transform: rotate(-45deg);
+
+    animation: latido 1.1s infinite;
+
+    filter:
+        drop-shadow(0 0 15px #ff1744)
+        drop-shadow(0 0 30px rgba(255,0,70,.6));
+
+    margin-bottom: 65px;
+}
+
+.corazon::before,
+.corazon::after {
+    content: "";
+
+    position: absolute;
+
+    width: 110px;
+    height: 110px;
+
+    background: #ff1744;
+
+    border-radius: 50%;
+}
+
+.corazon::before {
+    top: -55px;
+    left: 0;
+}
+
+.corazon::after {
+    top: 0;
+    left: 55px;
+}
+
+@keyframes latido {
+
+    0%, 100% {
+        transform: rotate(-45deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(-45deg) scale(1.18);
+    }
+}
+
+
+/* =========================
+   TITULO
+========================= */
+
+h1 {
+    color: white;
+
+    font-size: 46px;
+
+    line-height: 1.2;
+
+    text-shadow:
+        0 4px 12px rgba(0,0,0,.35);
+
+    animation: aparecerTexto 1.5s ease;
+}
+
+.nombre {
+    color: #fff700;
+
+    text-shadow:
+        0 0 10px rgba(255,247,0,.5);
+}
+
+@keyframes aparecerTexto {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* =========================
+   INSTRUCCIONES
+========================= */
+
+.instrucciones {
+    position: fixed;
+
+    left: 10px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 115px;
+
+    padding: 10px 8px;
+
+    background: rgba(255,255,255,.18);
+
+    border: 1px solid rgba(255,255,255,.35);
+
+    border-radius: 12px;
+
+    backdrop-filter: blur(8px);
+
+    color: white;
+
+    font-size: 10px;
+
+    line-height: 1.35;
+
+    text-align: center;
+
+    z-index: 50;
+
+    box-shadow:
+        0 5px 20px rgba(0,0,0,.12);
+}
+
+.instrucciones strong {
+    display: block;
+
+    font-size: 11px;
+
+    margin-bottom: 4px;
+}
+
+.instrucciones span {
+    font-size: 16px;
+}
+
+
+/* =========================
+   CARTAS NORMALES
+========================= */
+
+.carta {
+    position: absolute;
+
+    width: 145px;
+    height: 185px;
+
+    perspective: 1200px;
+
+    cursor: pointer;
+
+    z-index: 20;
+
+    animation: entradaCarta .9s ease;
+}
+
+.carta.abierta {
+    z-index: 100;
+}
+
+
+/* =========================
+   POSICIONES
+========================= */
+
+.carta1 {
+    top: 4%;
+    left: 10%;
+}
+
+.carta2 {
+    top: 4%;
+    right: 10%;
+}
+
+.carta3 {
+    bottom: 4%;
+    left: 10%;
+}
+
+.carta4 {
+    bottom: 4%;
+    right: 10%;
+}
+
+.carta5 {
+    top: 29%;
+    left: 17%;
+}
+
+.carta6 {
+    top: 29%;
+    right: 17%;
+}
+
+
+/* =========================
+   CARTAS CON FOTO
+========================= */
+
+.carta7,
+.carta8 {
+
+    width: 210px;
+    height: 260px;
+
+}
+
+
+/* Posición de las cartas con foto */
+
+.carta7 {
+    bottom: 8%;
+    left: 28%;
+}
+
+.carta8 {
+    bottom: 8%;
+    right: 28%;
+}
+
+
+/* =========================
+   INTERIOR
+========================= */
+
+.carta-interior {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    transform-style: preserve-3d;
+
+    transition:
+        transform .8s cubic-bezier(.4,.2,.2,1);
+}
+
+.carta.abierta .carta-interior {
+    transform: rotateY(180deg);
+}
+
+
+/* =========================
+   FRENTE / ATRÁS
+========================= */
+
+.frente,
+.atras {
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    border-radius: 16px;
+
+    backface-visibility: hidden;
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,.28);
+}
+
+
+/* =========================
+   FRENTE
+========================= */
+
+.frente {
+
+    background: white;
+
+    border: 4px solid #ffd1e0;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: column;
+}
+
+.carta:hover .frente {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 18px 35px rgba(0,0,0,.35);
+}
+
+.sobre {
+
+    font-size: 45px;
+
+    animation:
+        sobreLatido 1.4s infinite;
+}
+
+.frente p {
+
+    margin-top: 8px;
+
+    color: #e94f86;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+@keyframes sobreLatido {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+
+/* =========================
+   PARTE TRASERA
+========================= */
+
+.atras {
+
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #fff0f7
+        );
+
+    border: 4px solid #ff8fba;
+
+    transform: rotateY(180deg);
+
+    padding: 15px;
+
+    display: flex;
+
+    justify-content: flex-start;
+
+    align-items: center;
+
+    flex-direction: column;
+
+    text-align: center;
+
+    overflow: hidden;
+}
+
+.atras h2 {
+
+    color: #e94f86;
+
+    font-size: 16px;
+
+    margin-bottom: 9px;
+
+    flex-shrink: 0;
+}
+
+.atras p {
+
+    color: #555;
+
+    font-size: 10.5px;
+
+    line-height: 1.35;
+
+    overflow-y: auto;
+
+    width: 100%;
+
+    padding-right: 3px;
+}
+
+
+/* =========================
+   SCROLL DEL TEXTO
+========================= */
+
+.atras p::-webkit-scrollbar {
+    width: 4px;
+}
+
+.atras p::-webkit-scrollbar-thumb {
+    background: #ff9fc0;
+
+    border-radius: 10px;
+}
+
+
+/* =========================
+   CARTAS CON FOTO
+========================= */
+
+.carta7 .atras,
+.carta8 .atras {
+
+    padding: 14px;
+
+    justify-content: flex-start;
+}
+
+
+/* Imagen */
+
+.imagen-carta {
+
+    width: 100%;
+
+    height: 105px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    margin-bottom: 8px;
+
+    border: 2px solid #ff9fc0;
+
+    background: #ffe5ef;
+
+    flex-shrink: 0;
+}
+
+
+/* Input */
+
+.input-imagen {
+
+    width: 100%;
+
+    font-size: 9px;
+
+    margin-bottom: 7px;
+
+    cursor: pointer;
+
+    flex-shrink: 0;
+}
+
+
+/* Texto */
+
+.mensaje-carta {
+
+    width: 100%;
+
+    height: 55px;
+
+    resize: none;
+
+    border:
+
+        1px solid #ffb1cc;
+
+    border-radius: 8px;
+
+    padding: 7px;
+
+    font-size: 10px;
+
+    font-family: Arial;
+
+    outline: none;
+
+    background: white;
+
+    flex-shrink: 0;
+}
+
+.mensaje-carta:focus {
+
+    border-color: #e94f86;
+
+    box-shadow:
+        0 0 5px rgba(233,79,134,.3);
+}
+
+
+/* Botón */
+
+.btn-guardar {
+
+    margin-top: 7px;
+
+    border: none;
+
+    background: #e94f86;
+
+    color: white;
+
+    padding: 6px 12px;
+
+    border-radius: 10px;
+
+    font-size: 10px;
+
+    cursor: pointer;
+
+    transition: .2s;
+
+    flex-shrink: 0;
+}
+
+.btn-guardar:hover {
+
+    transform: scale(1.05);
+
+    background: #d83d76;
+}
+
+
+/* =========================
+   ENTRADA CARTAS
+========================= */
+
+@keyframes entradaCarta {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(.4)
+            rotate(10deg);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1)
+            rotate(0);
+    }
+}
+
+
+/* =========================
+   CORAZONES FLOTANTES
+========================= */
+
+.corazoncito {
+
+    position: absolute;
+
+    bottom: -50px;
+
+    color: white;
+
+    pointer-events: none;
+
+    z-index: 2;
+
+    animation:
+        flotar 6s linear infinite;
+}
+
+@keyframes flotar {
+
+    0% {
+
+        transform:
+            translateY(0)
+            scale(.5)
+            rotate(0);
+
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+
+        transform:
+            translateY(-110vh)
+            scale(1.4)
+            rotate(360deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* =========================
+   CONFETI
+========================= */
+
+.confeti {
+
+    position: absolute;
+
+    top: -30px;
+
+    width: 8px;
+
+    height: 16px;
+
+    pointer-events: none;
+
+    z-index: 3;
+
+    animation:
+        caer 5s linear infinite;
+}
+
+@keyframes caer {
+
+    0% {
+
+        transform:
+            translateY(0)
+            rotate(0);
+    }
+
+    100% {
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+    }
+}
+
+
+/* =====================================================
+   TABLET / PANTALLAS MEDIANAS
+===================================================== */
+
+@media (max-width: 1200px) {
+
+    .carta {
+
+        width: 125px;
+        height: 165px;
+    }
+
+    .carta7,
+    .carta8 {
+
+        width: 180px;
+        height: 225px;
+    }
+
+    .carta1 {
+        left: 5%;
+    }
+
+    .carta2 {
+        right: 5%;
+    }
+
+    .carta3 {
+        left: 5%;
+    }
+
+    .carta4 {
+        right: 5%;
+    }
+
+    .carta5 {
+        left: 14%;
+    }
+
+    .carta6 {
+        right: 14%;
+    }
+
+    .carta7 {
+        left: 24%;
+    }
+
+    .carta8 {
+        right: 24%;
+    }
+
+    .centro {
+
+        width: 400px;
+    }
+
+    h1 {
+
+        font-size: 38px;
+    }
+}
+
+
+/* =====================================================
+   CELULAR
+===================================================== */
+
+@media (max-width: 700px) {
+
+    body {
+
+        overflow: hidden;
+
+        min-height: 100vh;
+    }
+
+    .cumple {
+
+        width: 100vw;
+
+        height: 100vh;
+    }
+
+
+    /* CENTRO */
+
+    .centro {
+
+        width: 220px;
+
+        top: 50%;
+
+        left: 50%;
+    }
+
+    h1 {
+
+        font-size: 25px;
+
+        line-height: 1.15;
+    }
+
+
+    /* CORAZÓN */
+
+    .corazon {
+
+        width: 65px;
+
+        height: 65px;
+
+        margin-bottom: 42px;
+    }
+
+    .corazon::before,
+    .corazon::after {
+
+        width: 65px;
+
+        height: 65px;
+    }
+
+    .corazon::before {
+
+        top: -32px;
+    }
+
+    .corazon::after {
+
+        left: 32px;
+    }
+
+
+    /* OCULTAMOS INSTRUCCIONES */
+
+    .instrucciones {
+
+        display: none;
+    }
+
+
+    /* CARTAS NORMALES */
+
+    .carta {
+
+        width: 90px;
+
+        height: 120px;
+    }
+
+
+    /* ESQUINAS */
+
+    .carta1 {
+
+        top: 3%;
+
+        left: 2%;
+    }
+
+    .carta2 {
+
+        top: 3%;
+
+        right: 2%;
+    }
+
+    .carta3 {
+
+        bottom: 3%;
+
+        left: 2%;
+    }
+
+    .carta4 {
+
+        bottom: 3%;
+
+        right: 2%;
+    }
+
+
+    /* LATERALES */
+
+    .carta5 {
+
+        top: 27%;
+
+        left: 2%;
+    }
+
+    .carta6 {
+
+        top: 27%;
+
+        right: 2%;
+    }
+
+
+    /* =========================
+       FOTOS EN CELULAR
+    ========================= */
+
+    .carta7,
+    .carta8 {
+
+        width: 145px;
+
+        height: 190px;
+
+        bottom: 19%;
+    }
+
+    .carta7 {
+
+        left: 4%;
+    }
+
+    .carta8 {
+
+        right: 4%;
+    }
+
+
+    /* FRENTE */
+
+    .sobre {
+
+        font-size: 30px;
+    }
+
+    .frente p {
+
+        font-size: 9px;
+
+        margin-top: 5px;
+    }
+
+
+    /* PARTE TRASERA */
+
+    .atras {
+
+        padding: 8px;
+    }
+
+    .atras h2 {
+
+        font-size: 11px;
+
+        margin-bottom: 5px;
+    }
+
+    .atras p {
+
+        font-size: 8px;
+
+        line-height: 1.25;
+    }
+
+
+    /* CARTAS FOTO */
+
+    .carta7 .atras,
+    .carta8 .atras {
+
+        padding: 8px;
+    }
+
+    .carta7 .atras h2,
+    .carta8 .atras h2 {
+
+        font-size: 11px;
+
+        margin-bottom: 5px;
+    }
+
+    .imagen-carta {
+
+        height: 65px;
+
+        margin-bottom: 5px;
+
+        border-radius: 7px;
+    }
+
+    .input-imagen {
+
+        font-size: 7px;
+
+        margin-bottom: 5px;
+    }
+
+    .mensaje-carta {
+
+        height: 42px;
+
+        padding: 5px;
+
+        font-size: 8px;
+    }
+
+    .btn-guardar {
+
+        margin-top: 4px;
+
+        padding: 4px 8px;
+
+        font-size: 8px;
+    }
+}
+
+
+/* =====================================================
+   CELULARES MUY CHICOS
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .carta {
+
+        width: 78px;
+
+        height: 105px;
+    }
+
+    .carta7,
+    .carta8 {
+
+        width: 125px;
+
+        height: 170px;
+
+        bottom: 18%;
+    }
+
+    .carta7 {
+
+        left: 2%;
+    }
+
+    .carta8 {
+
+        right: 2%;
+    }
+
+    .centro {
+
+        width: 190px;
+    }
+
+    h1 {
+
+        font-size: 22px;
+    }
+
+    .corazon {
+
+        width: 55px;
+
+        height: 55px;
+
+        margin-bottom: 35px;
+    }
+
+    .corazon::before,
+    .corazon::after {
+
+        width: 55px;
+
+        height: 55px;
+    }
+
+    .corazon::before {
+
+        top: -27px;
+    }
+
+    .corazon::after {
+
+        left: 27px;
+    }
+
+    .imagen-carta {
+
+        height: 55px;
+    }
+
+    .mensaje-carta {
+
+        height: 37px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- =========================
+     BOTÓN
+========================= -->
+
+<button id="boton" onclick="mostrarCumple()">
+    💝 APRETÁ ACÁ 💝
+</button>
+
+
+<!-- =========================
+     PANTALLA
+========================= -->
+
+<div class="cumple" id="cumple">
+
+
+<!-- =========================
+     INSTRUCCIONES
+========================= -->
+
+<div class="instrucciones">
+
+    <strong>💌 ¿Qué hacer?</strong>
+
+    <span>👆</span>
+
+    <br>
+
+    Tocá las cartas
+    para abrirlas.
+
+    <br><br>
+
+    ❤️
+
+    <br>
+
+    Cada una tiene
+    un mensaje.
+
+</div>
+
+
+<!-- =====================================================
+     CARTA 1
+===================================================== -->
+
+<div class="carta carta1" onclick="abrirCarta(this)">
+
+<div class="carta-interior">
+
+<div class="frente">
+
+<div class="sobre">💌</div>
+
+<p>Abrime ❤️</p>
+
+</div>
+
+<div class="atras">
+
+<h2>💖 Para Cristel</h2>
+
+<p>
+Sé que quizás hoy sea difícil,
+pero quiero que la pases bien.
+Aunque no esté, voy a pensar
+en vos y cantarte el feliz cumple
+desde casa.
+<br><br>
+Para mí seguís siendo
+alguien muy especial. ❤️
+</p>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =====================================================
+     CARTA 2
+===================================================== -->
+
+<div class="carta carta2" onclick="abrirCarta(this)">
+
+<div class="carta-interior">
+
+<div class="frente">
+
+<div class="sobre">💌</div>
+
+<p>Abrime ❤️</p>
+
+</div>
+
+<div class="atras">
+
+<h2>🎉 Deseos</h2>
+
+<p>
+Espero que tengas un gran día,
+Cristel Magalí Rocha,
+y que nadie te haga sentir mal.
+<br><br>
+Suerte en todo lo que
+te propongas, Cris.
+<br><br>
+✨❤️✨
+</p>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =====================================================
+     CARTA 3
+===================================================== -->
+
+<div class="carta carta3" onclick="abrirCarta(this)">
+
+<div class="carta-interior">
+
+<div class="frente">
+
+<div class="sobre">💌</div>
+
+<p>Abrime ❤️</p>
+
+</div>
+
+<div class="atras">
+
+<h2>🌟 Siempre</h2>
+
+<p>
+Nunca dejes de ser vos,
+con esa sonrisa, esa mirada
+y esa voz que tanto me gusta.
+<br><br>
+Tu forma de amar y preocuparte
+por los demás es parte de
+lo que te hace especial.
+<br><br>
+🥰💖
+</p>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =====================================================
+     CARTA 4
+===================================================== -->
+
+<div class="carta carta4" onclick="abrirCarta(this)">
+
+<div class="carta-interior">
+
+<div class="frente">
+
+<div class="sobre">💌</div>
+
+<p>Abrime ❤️</p>
+
+</div>
+
+<div class="atras">
+
+<h2>🎂 ¡Feliz cumple!</h2>
+
+<p>
+FELIZ CUMPLE CRISTEL ❤️
+<br><br>
+Ojalá hoy puedas pasarla lindo.
+Aunque no pueda estar ahí,
+espero que disfrutes mucho.
+<br><br>
+Acordate que no tenés que
+hacerte la fuerte siempre.
+<br><br>
+❤️🎉❤️
+</p>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =====================================================
+     CARTA 5
+===================================================== -->
+
+<div class="carta carta5" onclick="abrirCarta(this)">
+
+<div class="carta-interior">
+
+<div class="frente">
+
+<div class="sobre">💌</div>
+
+<p>Otra cartita 💕</p>
+
+</div>
+
+<div class="atras">
+
+<h2>🌷 Para vos</h2>
+
+<p>
+Te pido disculpas por las veces
+que te habré hecho mal.
+Sabés que te tengo mucho cariño
+porque te amé genuinamente.
+<br><br>
+Amé tu forma de ser, tu voz,
+tu forma cariñosa y también
+esa parte fría que tenés.
+<br><br>
+Aunque no se nos dio,
+te deseo lo mejor siempre.
+❤️
+</p>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =====================================================
+     CARTA 6
+===================================================== -->
+
+<div class="carta carta6" onclick="abrirCarta(this)">
+
+<div class="carta-interior">
+
+<div class="frente">
+
+<div class="sobre">💌</div>
+
+<p>Una más ❤️</p>
+
+</div>
+
+<div class="atras">
+
+<h2>✨ Recordá</h2>
+
+<p>
+Nunca dudes de lo que valés.
+Valés muchísimo más de lo que
+a veces pensás.
+<br><br>
+Cualquiera sería feliz viendo
+tus ojos, tu sonrisa o incluso
+cuando te hacés la ofendida.
+<br><br>
+Gracias por hacerme sentir
+amado de verdad.
+Lo intenté, aunque muchas veces
+no supe hacerlo de la mejor forma.
+<br><br>
+💖
+</p>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =====================================================
+     CARTA 7 - FOTO
+===================================================== -->
+
+<div class="carta carta7" onclick="abrirCarta(this)">
+
+<div class="carta-interior">
+
+<div class="frente">
+
+<div class="sobre">📸</div>
+
+<p>Tu foto ❤️</p>
+
+</div>
+
+<div class="atras">
+
+<h2>📷 Un recuerdo</h2>
+
+<img
+    id="imagen1"
+    class="imagen-carta"
+    src=""
+    alt="Tu imagen"
+    style="display:none;"
+>
+
+<input
+    class="input-imagen"
+    type="file"
+    accept="image/*"
+    onclick="event.stopPropagation()"
+    onchange="cargarImagen(event, 'imagen1')"
+>
+
+<textarea
+    class="mensaje-carta"
+    placeholder="Escribí algo lindo..."
+    onclick="event.stopPropagation()"
+></textarea>
+
+<button
+    class="btn-guardar"
+    onclick="guardarMensaje(event)"
+>
+    💖 Guardar
+</button>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =====================================================
+     CARTA 8 - FOTO
+===================================================== -->
+
+<div class="carta carta8" onclick="abrirCarta(this)">
+
+<div class="carta-interior">
+
+<div class="frente">
+
+<div class="sobre">🖼️</div>
+
+<p>Otra foto 💕</p>
+
+</div>
+
+<div class="atras">
+
+<h2>💝 Nuestro recuerdo</h2>
+
+<img
+    id="imagen2"
+    class="imagen-carta"
+    src=""
+    alt="Tu imagen"
+    style="display:none;"
+>
+
+<input
+    class="input-imagen"
+    type="file"
+    accept="image/*"
+    onclick="event.stopPropagation()"
+    onchange="cargarImagen(event, 'imagen2')"
+>
+
+<textarea
+    class="mensaje-carta"
+    placeholder="Escribí tu mensaje..."
+    onclick="event.stopPropagation()"
+></textarea>
+
+<button
+    class="btn-guardar"
+    onclick="guardarMensaje(event)"
+>
+    ❤️ Guardar
+</button>
+
+</div>
+
+</div>
+</div>
+
+
+<!-- =========================
+     CENTRO
+========================= -->
+
+<div class="centro">
+
+<div class="corazon"></div>
+
+<h1>
+
+🎉 ¡Feliz cumpleaños
+
+<span class="nombre">
+Cristel
+</span>
+
+! 🎂
+
+</h1>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* =========================
+   MOSTRAR CUMPLE
+========================= */
+
+function mostrarCumple() {
+
+    document.getElementById("boton").style.display = "none";
+
+    document.getElementById("cumple").style.display = "block";
+
+
+    /* CORAZONES */
+
+    for (let i = 0; i < 30; i++) {
+
+        const corazon =
+            document.createElement("div");
+
+        corazon.className =
+            "corazoncito";
+
+        corazon.innerHTML =
+            "❤️";
+
+        corazon.style.left =
+            Math.random() * 100 + "vw";
+
+        corazon.style.fontSize =
+            (18 + Math.random() * 28) + "px";
+
+        corazon.style.animationDelay =
+            Math.random() * 6 + "s";
+
+        document.body.appendChild(corazon);
+    }
+
+
+    /* CONFETI */
+
+    for (let i = 0; i < 100; i++) {
+
+        const confeti =
+            document.createElement("div");
+
+        confeti.className =
+            "confeti";
+
+        confeti.style.left =
+            Math.random() * 100 + "vw";
+
+        confeti.style.animationDelay =
+            Math.random() * 5 + "s";
+
+        confeti.style.background =
+            `hsl(
+                ${Math.random() * 360},
+                100%,
+                60%
+            )`;
+
+        document.body.appendChild(confeti);
+    }
+}
+
+
+/* =========================
+   ABRIR CARTA
+========================= */
+
+function abrirCarta(carta) {
+
+    carta.classList.toggle("abierta");
+
+}
+
+
+/* =========================
+   CARGAR IMAGEN
+========================= */
+
+function cargarImagen(event, id) {
+
+    event.stopPropagation();
+
+    const archivo =
+        event.target.files[0];
+
+    if (!archivo) return;
+
+    const lector =
+        new FileReader();
+
+    lector.onload =
+        function(e) {
+
+            const imagen =
+                document.getElementById(id);
+
+            imagen.src =
+                e.target.result;
+
+            imagen.style.display =
+                "block";
+        };
+
+    lector.readAsDataURL(archivo);
+}
+
+
+/* =========================
+   GUARDAR
+========================= */
+
+function guardarMensaje(event) {
+
+    event.stopPropagation();
+
+    const boton =
+        event.currentTarget;
+
+    boton.innerHTML =
+        "✅ Guardado";
+
+    setTimeout(() => {
+
+        boton.innerHTML =
+            "💖 Guardar";
+
+    }, 1500);
+}
+
+</script>
+
+</body>
+</html>
